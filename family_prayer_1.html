@@ -7,10 +7,23 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fff;color:#171717;font-family:system-ui,-apple-system,'Noto Sans KR',sans-serif;font-size:20px;line-height:1.85}main{max-width:760px;margin:auto;padding:24px 16px 40px}h1{font-size:1.4em;line-height:1.4;margin:0 0 24px;padding-bottom:14px;border-bottom:2px solid #00695c}.prayer{display:grid;grid-template-columns:1.25em minmax(0,1fr);gap:0 .2em;margin:0 0 20px}.lines span{display:block;margin-bottom:.35em;word-break:keep-all;overflow-wrap:break-word}.lines span:last-child{margin-bottom:0}
 </style>
-</head>
+<style id="liturgical-symbol-standard">
+/* Common liturgical symbols: equal outer diameter, scalable with text. */
+.liturgical-symbol{display:inline-block;width:1.05em;height:1.05em;box-sizing:border-box;position:relative;vertical-align:middle;letter-spacing:0;flex:none;line-height:1;color:inherit}
+.liturgical-symbol::before,.liturgical-symbol::after{content:"";position:absolute;box-sizing:border-box;border-radius:50%;pointer-events:none}
+.liturgical-symbol::before{inset:0;border:.065em solid currentColor}
+.liturgical-symbol.filled::before{background:currentColor}
+.liturgical-symbol.double::after{inset:.19em;border:.065em solid currentColor}
+.liturgical-symbol .symbol-text{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.turn{padding-left:1.5em!important}
+.turn .liturgical-symbol{position:absolute;left:0;top:.375em;font-size:inherit;min-width:0;line-height:1}
+.prayer>.liturgical-symbol{margin-top:.4em}
+.liturgical-line{display:block;position:relative;padding-left:1.5em;white-space:normal}
+.liturgical-line>.liturgical-symbol{position:absolute;left:0;top:.375em}
+</style></head>
 <body><main>
 <h1>가정을 위한 기도 1</h1>
-<div class="prayer"><span>○</span><div class="lines"><span>마리아와 요셉에게 순종하시며</span><span>가정생활을 거룩하게 하신 예수님,</span><span>저희 가정을 거룩하게 하시고</span><span>저희가 성가정을 본받아</span><span>주님의 뜻을 따라 살게 하소서.</span></div></div>
-<div class="prayer"><span>●</span><div class="lines"><span>가정생활의 자랑이며 모범이신</span><span>성모 마리아와 성 요셉,</span><span>저희 집안을 위하여 빌어 주시어</span><span>모든 가족이 건강하고 행복하게 하시며</span><span>언제나 주님을 섬기고 이웃을 사랑하며 살다가</span><span>주님의 은총으로 영원한 천상 가정에 들게 하소서.</span></div></div>
-<div class="prayer"><span>◎</span><div>아멘.</div></div>
+<div class="prayer"><span  class="liturgical-symbol open"><span class="symbol-text">○</span></span><div class="lines"><span>마리아와 요셉에게 순종하시며</span><span>가정생활을 거룩하게 하신 예수님,</span><span>저희 가정을 거룩하게 하시고</span><span>저희가 성가정을 본받아</span><span>주님의 뜻을 따라 살게 하소서.</span></div></div>
+<div class="prayer"><span  class="liturgical-symbol filled"><span class="symbol-text">●</span></span><div class="lines"><span>가정생활의 자랑이며 모범이신</span><span>성모 마리아와 성 요셉,</span><span>저희 집안을 위하여 빌어 주시어</span><span>모든 가족이 건강하고 행복하게 하시며</span><span>언제나 주님을 섬기고 이웃을 사랑하며 살다가</span><span>주님의 은총으로 영원한 천상 가정에 들게 하소서.</span></div></div>
+<div class="prayer"><span  class="liturgical-symbol double"><span class="symbol-text">◎</span></span><div>아멘.</div></div>
 </main></body></html>
